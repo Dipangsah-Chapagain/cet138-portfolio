@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap | Dipangsah Chapagain</title>
+  <meta name="description" content="A Bootstrap card grid, modal and accordion.">
+  <meta name="author" content="Dipangsah Chapagain">
+  <meta name="theme-color" content="#0b2a5b">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-ch="4">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Dipangsah Chapagain, home"><img src="assets/images/favicon.svg" width="38" height="38" alt="">Dipangsah Chapagain</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="fullstack.html">Full stack</a>
+      <a href="html.html">HTML</a>
+      <a href="css.html">CSS</a>
+      <a href="bootstrap.html" class="current" aria-current="page">Bootstrap</a>
+      <a href="javascript.html">JavaScript</a>
+    </nav>
+    <button type="button" id="viewCode">View code</button>
+  </div>
+</header>
+<main id="main" class="wrap">
+
+  <div class="intro">
+    <div class="label">Chapter 4 of 5 · Bootstrap</div>
+    <h1>The heritage <em>gallery</em></h1>
+  </div>
+  <p class="lead">Bootstrap is a framework with ready-made CSS and JavaScript. Instead of writing every rule I add class names like <code>card</code> or <code>col-lg-4</code>. Only this page loads it.</p>
+  <p class="hint"><b>Try this</b> Hover a card, resize the window, open a Details button, then open the accordion.</p>
+
+  <div class="short">
+    <p>Bootstrap is a free toolkit of ready-made CSS classes and JavaScript components. It is quick and consistent, but sites can look alike and unused code adds weight.</p>
+    <p>A <b>container</b> sets the width and a <b>row</b> holds <b>columns</b> on a 12-part grid. <code>col-md-4</code> means 4 of 12 parts from 768px up.</p>
+    <p><b>Breakpoints</b> are minimum widths: sm 576px, md 768px, lg 992px, xl 1200px and xxl 1400px.</p>
+    <p><b>Components</b> like the modal and accordion work from data attributes such as <code>data-bs-toggle</code>, so no JavaScript of my own is needed.</p>
+  </div>
+
+  <section class="panel">
+    <h2>Responsive card grid</h2>
+    <div class="row g-3">
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100">
+          <img class="card-img-top" src="assets/images/sites/kathmandu.svg" width="480" height="300" loading="lazy" alt="Illustration of a three-tier pagoda temple on a stepped plinth">
+          <div class="card-body d-flex flex-column">
+            <span class="badge text-bg-primary align-self-start mb-2">Durbar Square</span>
+            <h3 class="card-title h5">Kathmandu Durbar Square</h3>
+            <p class="text-secondary">Kathmandu</p>
+            <button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="kathmandu" data-title="Kathmandu Durbar Square" data-text="The old royal palace complex of the Malla and Shah kings, ringed by temples.">Details</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100">
+          <img class="card-img-top" src="assets/images/sites/patan.svg" width="480" height="300" loading="lazy" alt="Illustration of a stone temple with stacked arches and a tall curved tower">
+          <div class="card-body d-flex flex-column">
+            <span class="badge text-bg-primary align-self-start mb-2">Durbar Square</span>
+            <h3 class="card-title h5">Patan Durbar Square</h3>
+            <p class="text-secondary">Lalitpur</p>
+            <button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="patan" data-title="Patan Durbar Square" data-text="A square of Newar architecture, famous for carved wooden windows and bronze work.">Details</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100">
+          <img class="card-img-top" src="assets/images/sites/bhaktapur.svg" width="480" height="300" loading="lazy" alt="Illustration of the brick palace with a row of windows and a golden gate">
+          <div class="card-body d-flex flex-column">
+            <span class="badge text-bg-primary align-self-start mb-2">Durbar Square</span>
+            <h3 class="card-title h5">Bhaktapur Durbar Square</h3>
+            <p class="text-secondary">Bhaktapur</p>
+            <button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="bhaktapur" data-title="Bhaktapur Durbar Square" data-text="A medieval city square known for the 55-Window Palace.">Details</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100">
+          <img class="card-img-top" src="assets/images/sites/swayambhunath.svg" width="480" height="300" loading="lazy" alt="Illustration of the stupa on its hill above a long stairway">
+          <div class="card-body d-flex flex-column">
+            <span class="badge text-bg-primary align-self-start mb-2">Stupa</span>
+            <h3 class="card-title h5">Swayambhunath</h3>
+            <p class="text-secondary">Kathmandu</p>
+            <button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="swayambhunath" data-title="Swayambhunath" data-text="A hilltop stupa often called the Monkey Temple.">Details</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100">
+          <img class="card-img-top" src="assets/images/sites/boudhanath.svg" width="480" height="300" loading="lazy" alt="Illustration of the great white stupa under prayer flags">
+          <div class="card-body d-flex flex-column">
+            <span class="badge text-bg-primary align-self-start mb-2">Stupa</span>
+            <h3 class="card-title h5">Boudhanath</h3>
+            <p class="text-secondary">Kathmandu</p>
+            <button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="boudhanath" data-title="Boudhanath" data-text="One of the largest stupas in the world, painted with the Buddha's watchful eyes.">Details</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100">
+          <img class="card-img-top" src="assets/images/sites/pashupatinath.svg" width="480" height="300" loading="lazy" alt="Illustration of a golden-roofed temple beside a river">
+          <div class="card-body d-flex flex-column">
+            <span class="badge text-bg-primary align-self-start mb-2">Temple</span>
+            <h3 class="card-title h5">Pashupatinath</h3>
+            <p class="text-secondary">Kathmandu</p>
+            <button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="pashupatinath" data-title="Pashupatinath" data-text="A major Hindu temple on the banks of the Bagmati river.">Details</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100">
+          <img class="card-img-top" src="assets/images/sites/changu.svg" width="480" height="300" loading="lazy" alt="Illustration of a pagoda temple on a hilltop with stone pillars">
+          <div class="card-body d-flex flex-column">
+            <span class="badge text-bg-primary align-self-start mb-2">Temple</span>
+            <h3 class="card-title h5">Changu Narayan</h3>
+            <p class="text-secondary">Bhaktapur</p>
+            <button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="changu" data-title="Changu Narayan" data-text="A hilltop temple to Vishnu, among the oldest in the valley.">Details</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card h-100 bg-light border-primary-subtle">
+          <img class="card-img-top plan-img" src="assets/images/valley.svg" width="400" height="486" loading="lazy" alt="Illustration of the Himalaya inside an arch">
+          <div class="card-body d-flex flex-column">
+            <span class="badge text-bg-warning align-self-start mb-2">Next step</span>
+            <h3 class="card-title h5">Plan your visit</h3>
+            <p class="text-secondary">Pick a site and send the form.</p>
+            <a class="btn btn-primary btn-sm mt-auto align-self-start" href="html.html">Open the form</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="mt mb-0">Window: <b id="widthNow"></b> px, breakpoint: <b id="breakpoint"></b></p>
+    <p class="note"><b>How it works</b><br>Each card is in a column with <code>col-12 col-sm-6 col-lg-4</code>. That means full width on phones, two across from the small breakpoint and three across from large. The Details buttons use <code>data-bs-toggle="modal"</code>, so Bootstrap opens the modal and my script only fills in the picture and the text.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Visitor tips</h2>
+    <div class="accordion" id="tips">
+      <div class="accordion-item">
+        <h4 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tip1">When should I go?</button></h4>
+        <div id="tip1" class="accordion-collapse collapse show" data-bs-parent="#tips"><div class="accordion-body">Early morning is calmer and cooler, and the light is good for photos.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h4 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tip2">What should I wear?</button></h4>
+        <div id="tip2" class="accordion-collapse collapse" data-bs-parent="#tips"><div class="accordion-body">Cover your shoulders and knees, and wear shoes that are easy to take off.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h4 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tip3">Can I take photos?</button></h4>
+        <div id="tip3" class="accordion-collapse collapse" data-bs-parent="#tips"><div class="accordion-body">Usually yes outside, but always ask before photographing people or inside shrines.</div></div>
+      </div>
+    </div>
+    <p class="note"><b>How it works</b><br>The accordion is just HTML with Bootstrap classes. I wrote no JavaScript for it, because <code>data-bs-toggle="collapse"</code> tells Bootstrap what to open.</p>
+  </section>
+
+  <nav class="pager" aria-label="Chapters">
+    <a href="css.html">← Previous: CSS</a>
+    <a href="javascript.html">Next: JavaScript →</a>
+  </nav>
+
+</main>
+
+<div class="modal fade" id="siteModal" tabindex="-1" aria-labelledby="siteModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-4" id="siteModalTitle"></h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <img id="siteModalImg" class="modal-img" width="480" height="300" alt="">
+      <div class="modal-body" id="siteModalText"></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/images/favicon.svg" width="32" height="32" alt="">
+    <span>© 2026 Dipangsah Chapagain · Student ID bj28li · CET138 Full Stack Development ePortfolio<br>ISMT College Chitwan, affiliated to the University of Sunderland</span>
+  </div>
+</footer>
+
+<dialog id="codeDialog" aria-labelledby="codeTitle">
+  <div class="row">
+    <h2 id="codeTitle">Source code</h2>
+    <button type="button" id="codeClose" aria-label="Close">×</button>
+  </div>
+  <div class="row">
+    <select id="codeFile" aria-label="Choose a file"></select>
+    <button type="button" id="codeCopy">Copy code</button>
+  </div>
+  <pre id="codeListing" tabindex="0">Choose a file above.</pre>
+</dialog>
+<div class="curtain" id="curtain" aria-hidden="true">
+  <span style="background:#1f6fd6"></span><span style="background:#f3efe3"></span><span style="background:#c8202f"></span><span style="background:#2e9e5b"></span><span style="background:#f3c13a"></span>
+  <img src="assets/images/favicon.svg" width="84" height="84" alt="">
+</div>
+<template data-file="bootstrap.html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en-GB"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;Bootstrap | Dipangsah Chapagain&lt;/title&gt;
+  &lt;meta name="description" content="A Bootstrap card grid, modal and accordion."&gt;
+  &lt;meta name="author" content="Dipangsah Chapagain"&gt;
+  &lt;meta name="theme-color" content="#0b2a5b"&gt;
+  &lt;link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml"&gt;
+  &lt;link rel="icon" href="assets/images/favicon.ico" sizes="any"&gt;
+  &lt;link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png"&gt;
+  &lt;link rel="stylesheet" href="assets/vendor/bootstrap.min.css"&gt;
+  &lt;link rel="stylesheet" href="css/style.css"&gt;
+&lt;/head&gt;
+&lt;body data-ch="4"&gt;
+&lt;a class="skip" href="#main"&gt;Skip to content&lt;/a&gt;
+&lt;header class="bar"&gt;
+  &lt;div class="wrap"&gt;
+    &lt;a class="brand" href="index.html" aria-label="Dipangsah Chapagain, home"&gt;&lt;img src="assets/images/favicon.svg" width="38" height="38" alt=""&gt;Dipangsah Chapagain&lt;/a&gt;
+    &lt;nav aria-label="Main"&gt;
+      &lt;a href="index.html"&gt;Home&lt;/a&gt;
+      &lt;a href="fullstack.html"&gt;Full stack&lt;/a&gt;
+      &lt;a href="html.html"&gt;HTML&lt;/a&gt;
+      &lt;a href="css.html"&gt;CSS&lt;/a&gt;
+      &lt;a href="bootstrap.html" class="current" aria-current="page"&gt;Bootstrap&lt;/a&gt;
+      &lt;a href="javascript.html"&gt;JavaScript&lt;/a&gt;
+    &lt;/nav&gt;
+    &lt;button type="button" id="viewCode"&gt;View code&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+&lt;main id="main" class="wrap"&gt;
+
+  &lt;div class="intro"&gt;
+    &lt;div class="label"&gt;Chapter 4 of 5 · Bootstrap&lt;/div&gt;
+    &lt;h1&gt;The heritage &lt;em&gt;gallery&lt;/em&gt;&lt;/h1&gt;
+  &lt;/div&gt;
+  &lt;p class="lead"&gt;Bootstrap is a framework with ready-made CSS and JavaScript. Instead of writing every rule I add class names like &lt;code&gt;card&lt;/code&gt; or &lt;code&gt;col-lg-4&lt;/code&gt;. Only this page loads it.&lt;/p&gt;
+  &lt;p class="hint"&gt;&lt;b&gt;Try this&lt;/b&gt; Hover a card, resize the window, open a Details button, then open the accordion.&lt;/p&gt;
+
+  &lt;div class="short"&gt;
+    &lt;p&gt;Bootstrap is a free toolkit of ready-made CSS classes and JavaScript components. It is quick and consistent, but sites can look alike and unused code adds weight.&lt;/p&gt;
+    &lt;p&gt;A &lt;b&gt;container&lt;/b&gt; sets the width and a &lt;b&gt;row&lt;/b&gt; holds &lt;b&gt;columns&lt;/b&gt; on a 12-part grid. &lt;code&gt;col-md-4&lt;/code&gt; means 4 of 12 parts from 768px up.&lt;/p&gt;
+    &lt;p&gt;&lt;b&gt;Breakpoints&lt;/b&gt; are minimum widths: sm 576px, md 768px, lg 992px, xl 1200px and xxl 1400px.&lt;/p&gt;
+    &lt;p&gt;&lt;b&gt;Components&lt;/b&gt; like the modal and accordion work from data attributes such as &lt;code&gt;data-bs-toggle&lt;/code&gt;, so no JavaScript of my own is needed.&lt;/p&gt;
+  &lt;/div&gt;
+
+  &lt;section class="panel"&gt;
+    &lt;h2&gt;Responsive card grid&lt;/h2&gt;
+    &lt;div class="row g-3"&gt;
+      &lt;div class="col-12 col-sm-6 col-lg-4"&gt;
+        &lt;div class="card h-100"&gt;
+          &lt;img class="card-img-top" src="assets/images/sites/kathmandu.svg" width="480" height="300" loading="lazy" alt="Illustration of a three-tier pagoda temple on a stepped plinth"&gt;
+          &lt;div class="card-body d-flex flex-column"&gt;
+            &lt;span class="badge text-bg-primary align-self-start mb-2"&gt;Durbar Square&lt;/span&gt;
+            &lt;h3 class="card-title h5"&gt;Kathmandu Durbar Square&lt;/h3&gt;
+            &lt;p class="text-secondary"&gt;Kathmandu&lt;/p&gt;
+            &lt;button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="kathmandu" data-title="Kathmandu Durbar Square" data-text="The old royal palace complex of the Malla and Shah kings, ringed by temples."&gt;Details&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="col-12 col-sm-6 col-lg-4"&gt;
+        &lt;div class="card h-100"&gt;
+          &lt;img class="card-img-top" src="assets/images/sites/patan.svg" width="480" height="300" loading="lazy" alt="Illustration of a stone temple with stacked arches and a tall curved tower"&gt;
+          &lt;div class="card-body d-flex flex-column"&gt;
+            &lt;span class="badge text-bg-primary align-self-start mb-2"&gt;Durbar Square&lt;/span&gt;
+            &lt;h3 class="card-title h5"&gt;Patan Durbar Square&lt;/h3&gt;
+            &lt;p class="text-secondary"&gt;Lalitpur&lt;/p&gt;
+            &lt;button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="patan" data-title="Patan Durbar Square" data-text="A square of Newar architecture, famous for carved wooden windows and bronze work."&gt;Details&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="col-12 col-sm-6 col-lg-4"&gt;
+        &lt;div class="card h-100"&gt;
+          &lt;img class="card-img-top" src="assets/images/sites/bhaktapur.svg" width="480" height="300" loading="lazy" alt="Illustration of the brick palace with a row of windows and a golden gate"&gt;
+          &lt;div class="card-body d-flex flex-column"&gt;
+            &lt;span class="badge text-bg-primary align-self-start mb-2"&gt;Durbar Square&lt;/span&gt;
+            &lt;h3 class="card-title h5"&gt;Bhaktapur Durbar Square&lt;/h3&gt;
+            &lt;p class="text-secondary"&gt;Bhaktapur&lt;/p&gt;
+            &lt;button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="bhaktapur" data-title="Bhaktapur Durbar Square" data-text="A medieval city square known for the 55-Window Palace."&gt;Details&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="col-12 col-sm-6 col-lg-4"&gt;
+        &lt;div class="card h-100"&gt;
+          &lt;img class="card-img-top" src="assets/images/sites/swayambhunath.svg" width="480" height="300" loading="lazy" alt="Illustration of the stupa on its hill above a long stairway"&gt;
+          &lt;div class="card-body d-flex flex-column"&gt;
+            &lt;span class="badge text-bg-primary align-self-start mb-2"&gt;Stupa&lt;/span&gt;
+            &lt;h3 class="card-title h5"&gt;Swayambhunath&lt;/h3&gt;
+            &lt;p class="text-secondary"&gt;Kathmandu&lt;/p&gt;
+            &lt;button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="swayambhunath" data-title="Swayambhunath" data-text="A hilltop stupa often called the Monkey Temple."&gt;Details&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="col-12 col-sm-6 col-lg-4"&gt;
+        &lt;div class="card h-100"&gt;
+          &lt;img class="card-img-top" src="assets/images/sites/boudhanath.svg" width="480" height="300" loading="lazy" alt="Illustration of the great white stupa under prayer flags"&gt;
+          &lt;div class="card-body d-flex flex-column"&gt;
+            &lt;span class="badge text-bg-primary align-self-start mb-2"&gt;Stupa&lt;/span&gt;
+            &lt;h3 class="card-title h5"&gt;Boudhanath&lt;/h3&gt;
+            &lt;p class="text-secondary"&gt;Kathmandu&lt;/p&gt;
+            &lt;button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="boudhanath" data-title="Boudhanath" data-text="One of the largest stupas in the world, painted with the Buddha's watchful eyes."&gt;Details&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="col-12 col-sm-6 col-lg-4"&gt;
+        &lt;div class="card h-100"&gt;
+          &lt;img class="card-img-top" src="assets/images/sites/pashupatinath.svg" width="480" height="300" loading="lazy" alt="Illustration of a golden-roofed temple beside a river"&gt;
+          &lt;div class="card-body d-flex flex-column"&gt;
+            &lt;span class="badge text-bg-primary align-self-start mb-2"&gt;Temple&lt;/span&gt;
+            &lt;h3 class="card-title h5"&gt;Pashupatinath&lt;/h3&gt;
+            &lt;p class="text-secondary"&gt;Kathmandu&lt;/p&gt;
+            &lt;button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="pashupatinath" data-title="Pashupatinath" data-text="A major Hindu temple on the banks of the Bagmati river."&gt;Details&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="col-12 col-sm-6 col-lg-4"&gt;
+        &lt;div class="card h-100"&gt;
+          &lt;img class="card-img-top" src="assets/images/sites/changu.svg" width="480" height="300" loading="lazy" alt="Illustration of a pagoda temple on a hilltop with stone pillars"&gt;
+          &lt;div class="card-body d-flex flex-column"&gt;
+            &lt;span class="badge text-bg-primary align-self-start mb-2"&gt;Temple&lt;/span&gt;
+            &lt;h3 class="card-title h5"&gt;Changu Narayan&lt;/h3&gt;
+            &lt;p class="text-secondary"&gt;Bhaktapur&lt;/p&gt;
+            &lt;button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#siteModal" data-img="changu" data-title="Changu Narayan" data-text="A hilltop temple to Vishnu, among the oldest in the valley."&gt;Details&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="col-12 col-sm-6 col-lg-4"&gt;
+        &lt;div class="card h-100 bg-light border-primary-subtle"&gt;
+          &lt;img class="card-img-top plan-img" src="assets/images/valley.svg" width="400" height="486" loading="lazy" alt="Illustration of the Himalaya inside an arch"&gt;
+          &lt;div class="card-body d-flex flex-column"&gt;
+            &lt;span class="badge text-bg-warning align-self-start mb-2"&gt;Next step&lt;/span&gt;
+            &lt;h3 class="card-title h5"&gt;Plan your visit&lt;/h3&gt;
+            &lt;p class="text-secondary"&gt;Pick a site and send the form.&lt;/p&gt;
+            &lt;a class="btn btn-primary btn-sm mt-auto align-self-start" href="html.html"&gt;Open the form&lt;/a&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;p class="mt mb-0"&gt;Window: &lt;b id="widthNow"&gt;&lt;/b&gt; px, breakpoint: &lt;b id="breakpoint"&gt;&lt;/b&gt;&lt;/p&gt;
+    &lt;p class="note"&gt;&lt;b&gt;How it works&lt;/b&gt;&lt;br&gt;Each card is in a column with &lt;code&gt;col-12 col-sm-6 col-lg-4&lt;/code&gt;. That means full width on phones, two across from the small breakpoint and three across from large. The Details buttons use &lt;code&gt;data-bs-toggle="modal"&lt;/code&gt;, so Bootstrap opens the modal and my script only fills in the picture and the text.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section class="panel"&gt;
+    &lt;h2&gt;Visitor tips&lt;/h2&gt;
+    &lt;div class="accordion" id="tips"&gt;
+      &lt;div class="accordion-item"&gt;
+        &lt;h4 class="accordion-header"&gt;&lt;button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tip1"&gt;When should I go?&lt;/button&gt;&lt;/h4&gt;
+        &lt;div id="tip1" class="accordion-collapse collapse show" data-bs-parent="#tips"&gt;&lt;div class="accordion-body"&gt;Early morning is calmer and cooler, and the light is good for photos.&lt;/div&gt;&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="accordion-item"&gt;
+        &lt;h4 class="accordion-header"&gt;&lt;button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tip2"&gt;What should I wear?&lt;/button&gt;&lt;/h4&gt;
+        &lt;div id="tip2" class="accordion-collapse collapse" data-bs-parent="#tips"&gt;&lt;div class="accordion-body"&gt;Cover your shoulders and knees, and wear shoes that are easy to take off.&lt;/div&gt;&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="accordion-item"&gt;
+        &lt;h4 class="accordion-header"&gt;&lt;button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tip3"&gt;Can I take photos?&lt;/button&gt;&lt;/h4&gt;
+        &lt;div id="tip3" class="accordion-collapse collapse" data-bs-parent="#tips"&gt;&lt;div class="accordion-body"&gt;Usually yes outside, but always ask before photographing people or inside shrines.&lt;/div&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;p class="note"&gt;&lt;b&gt;How it works&lt;/b&gt;&lt;br&gt;The accordion is just HTML with Bootstrap classes. I wrote no JavaScript for it, because &lt;code&gt;data-bs-toggle="collapse"&lt;/code&gt; tells Bootstrap what to open.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;nav class="pager" aria-label="Chapters"&gt;
+    &lt;a href="css.html"&gt;← Previous: CSS&lt;/a&gt;
+    &lt;a href="javascript.html"&gt;Next: JavaScript →&lt;/a&gt;
+  &lt;/nav&gt;
+
+&lt;/main&gt;
+
+&lt;div class="modal fade" id="siteModal" tabindex="-1" aria-labelledby="siteModalTitle" aria-hidden="true"&gt;
+  &lt;div class="modal-dialog modal-dialog-centered"&gt;
+    &lt;div class="modal-content"&gt;
+      &lt;div class="modal-header"&gt;
+        &lt;h2 class="modal-title fs-4" id="siteModalTitle"&gt;&lt;/h2&gt;
+        &lt;button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"&gt;&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;img id="siteModalImg" class="modal-img" width="480" height="300" alt=""&gt;
+      &lt;div class="modal-body" id="siteModalText"&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;footer&gt;
+  &lt;div class="wrap"&gt;
+    &lt;img src="assets/images/favicon.svg" width="32" height="32" alt=""&gt;
+    &lt;span&gt;© 2026 Dipangsah Chapagain · Student ID bj28li · CET138 Full Stack Development ePortfolio&lt;br&gt;ISMT College Chitwan, affiliated to the University of Sunderland&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/footer&gt;
+
+&lt;dialog id="codeDialog" aria-labelledby="codeTitle"&gt;
+  &lt;div class="row"&gt;
+    &lt;h2 id="codeTitle"&gt;Source code&lt;/h2&gt;
+    &lt;button type="button" id="codeClose" aria-label="Close"&gt;×&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class="row"&gt;
+    &lt;select id="codeFile" aria-label="Choose a file"&gt;&lt;/select&gt;
+    &lt;button type="button" id="codeCopy"&gt;Copy code&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;pre id="codeListing" tabindex="0"&gt;Choose a file above.&lt;/pre&gt;
+&lt;/dialog&gt;
+&lt;div class="curtain" id="curtain" aria-hidden="true"&gt;
+  &lt;span style="background:#1f6fd6"&gt;&lt;/span&gt;&lt;span style="background:#f3efe3"&gt;&lt;/span&gt;&lt;span style="background:#c8202f"&gt;&lt;/span&gt;&lt;span style="background:#2e9e5b"&gt;&lt;/span&gt;&lt;span style="background:#f3c13a"&gt;&lt;/span&gt;
+  &lt;img src="assets/images/favicon.svg" width="84" height="84" alt=""&gt;
+&lt;/div&gt;
+
+&lt;script src="assets/vendor/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;script src="js/common.js"&gt;&lt;/script&gt;
+&lt;script src="js/bootstrap.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</template>
+<template data-file="style.css">/* Dipangsah Chapagain, CET138 ePortfolio */
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/playfair-display-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/playfair-display-latin-400-italic.woff2") format("woff2");
+  font-style: italic;
+}
+@font-face {
+  font-family: "Cinzel";
+  src: url("../assets/fonts/cinzel-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+}
+
+:root {
+  --paper: #faf8f3;
+  --white: #ffffff;
+  --ink: #0e1b36;
+  --soft: #56627a;
+  --line: #e4e0d4;
+  --tint: #f1f4fb;
+  --navy: #0b2a5b;
+  --blue: #1d5fe0;
+  --cyan: #12b5d9;
+  --gold: #c9962b;
+  --hi: var(--blue);          /* each chapter sets its own colour, see the end of this file */
+  --hi-text: var(--blue);
+
+  --serif: "Playfair Display", Georgia, serif;
+  --caps: "Cinzel", Georgia, serif;
+  --sans: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--sans); }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--blue); }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+h1, h2, h3 { margin: 0; line-height: 1.15; }
+h1, h2 { font-family: var(--serif); color: var(--navy); }
+h2 { font-size: 26px; }
+h3 { font-size: 16px; }
+p { color: var(--soft); margin: 10px 0 16px; }
+code { font-family: var(--mono); font-size: 0.9em; color: #8a2a66; }
+svg { width: 20px; height: 20px; flex: none; }
+.wrap { width: min(1080px, 90%); margin: 0 auto; }
+.mt { margin-top: 22px; }
+
+.label, small { font: 600 12px/1.5 var(--mono); letter-spacing: 1.4px; text-transform: uppercase; color: var(--soft); }
+.label { color: var(--hi-text); }
+
+/* header */
+.bar { position: sticky; top: 0; z-index: 10; background: rgba(250, 248, 243, 0.95); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+/* the five prayer-flag colours: blue, white, red, green, yellow */
+.bar::before {
+  content: "";
+  display: block;
+  height: 4px;
+  background: linear-gradient(90deg, #1f6fd6 0 20%, #e9e5d8 20% 40%, #c8202f 40% 60%, #2e9e5b 60% 80%, #f3c13a 80%);
+}
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; }
+.brand { display: flex; align-items: center; gap: 12px; font: 600 15px var(--caps); letter-spacing: 3px; color: var(--navy); }
+.brand img { width: 36px; height: 36px; }
+.bar nav { display: flex; gap: 26px; font-size: 15px; color: var(--soft); }
+.bar nav a { padding: 6px 0; border-bottom: 2px solid transparent; }
+.bar nav a:hover { color: var(--ink); }
+.bar nav a.current { color: var(--navy); font-weight: 600; border-color: var(--gold); }
+
+/* buttons and form controls */
+button, .button, input, select { font: inherit; color: inherit; background: var(--white); border: 1px solid #cfd6e6; border-radius: 8px; padding: 9px 14px; }
+button, .button { font-weight: 600; font-size: 15px; cursor: pointer; }
+button:hover { border-color: var(--blue); color: var(--blue); }
+button:disabled { opacity: 0.5; }
+.button, button.main { background: var(--navy); border-color: var(--navy); color: #fff; }
+.button:hover, button.main:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
+.button { display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 99px; }
+.plain { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; padding: 12px 4px; }
+.buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.field { display: block; margin: 0 0 14px; font-weight: 600; font-size: 15px; }
+.field input, .field select { display: block; width: 100%; margin-top: 5px; font-weight: 400; }
+.field input[type="checkbox"] { display: inline; width: auto; margin: 0 6px 0 0; }
+input[type="range"] { padding: 0; accent-color: var(--blue); }
+input[type="checkbox"] { accent-color: var(--blue); }
+.error { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: #b4233a; }
+input.bad { border-color: #b4233a; }
+input.good { border-color: #1a8f55; }
+
+/* home page */
+.hero { display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 48px; padding: 64px 0 56px; }
+.hero .namaste { font: italic 26px var(--serif); color: var(--gold); margin: 0 0 4px; }
+.hero h1 { font-size: clamp(44px, 6vw, 76px); line-height: 1.02; letter-spacing: -0.02em; margin: 14px 0 22px; }
+.hero p { font-size: 18px; max-width: 30em; margin-bottom: 28px; }
+.hero img { display: block; width: 100%; max-width: 340px; margin: 0 auto; }
+
+.section { border-top: 1px solid var(--line); padding: 44px 0; }
+.heading { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 8px; }
+/* the contents list: one row per chapter */
+.toc { list-style: none; margin: 0; padding: 0; }
+.toc a { display: grid; grid-template-columns: 70px 1fr auto; align-items: center; gap: 16px; padding: 20px 4px; border-bottom: 1px solid var(--line); }
+.toc .num { font: italic 30px var(--serif); color: var(--gold); }
+.toc strong { display: block; font: 700 22px var(--serif); color: var(--navy); }
+.toc span { color: var(--soft); font-size: 15px; }
+.toc svg { color: var(--blue); transition: transform 0.2s; }
+.toc li:last-child a { border-bottom: 0; }
+.toc a:hover { background: var(--white); }
+.toc a:hover svg { transform: translateX(6px); }
+
+.about { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: center; }
+.about img { display: block; width: 100%; max-width: 280px; margin: -30px auto; }
+.about h2 { margin: 10px 0 6px; }
+.ticks { list-style: none; padding: 0; margin: 0; color: var(--soft); }
+.ticks li { padding-left: 26px; margin-bottom: 6px; position: relative; }
+.ticks li::before { content: "\2726"; position: absolute; left: 0; color: var(--gold); }
+
+
+/* the 3D flag (home page) */
+.flag-sec { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: center; }
+.flag-sec h2 { margin: 10px 0 12px; font-size: clamp(26px, 3.2vw, 36px); }
+.flag-sec h2 em { color: var(--blue); }
+.flag-arch { position: relative; width: 100%; max-width: 380px; aspect-ratio: 400 / 486; margin: 0 auto; background: url("../assets/images/valley.svg") center / 100% 100% no-repeat; cursor: grab; touch-action: pan-y; }
+.flag-arch canvas, .flag-flat { position: absolute; inset: 0; width: 100%; height: 100%; }
+.flag-flat { object-fit: contain; padding: 18% 30% 22% 30%; }
+
+/* chapter pages */
+.intro { position: relative; margin: 52px 0 12px; }
+.intro::after { content: var(--n); position: absolute; right: 0; top: -30px; z-index: -1; font: 700 clamp(9rem, 24vw, 17rem) / 1 var(--serif); color: transparent; -webkit-text-stroke: 1.5px var(--hi); opacity: 0.4; pointer-events: none; }
+.intro h1 { font-size: clamp(32px, 4.6vw, 52px); margin-top: 8px; }
+.intro h1 em { color: var(--hi-text); }
+.lead { font-size: 18px; max-width: 44em; margin-bottom: 18px; }
+.hint { max-width: 44em; margin: 0 0 36px; padding-left: 16px; border-left: 3px solid var(--hi); font: italic 18px/1.5 var(--serif); color: var(--navy); }
+.hint b { font: 600 12px var(--mono); font-style: normal; letter-spacing: 1.4px; text-transform: uppercase; color: var(--hi-text); margin-right: 6px; }
+
+.panel { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: clamp(20px, 3vw, 36px); margin-bottom: 28px; }
+.panel &gt; h2 { font-size: 24px; margin-bottom: 14px; }
+.panel h3 { margin-bottom: 8px; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+.cols &gt; * { min-width: 0; }
+.note { margin: 26px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink); }
+.note b { font: 600 12px var(--mono); letter-spacing: 1.2px; text-transform: uppercase; color: var(--hi-text); }
+.tag { margin-left: 10px; padding: 2px 9px; vertical-align: middle; font: 600 11px var(--mono); letter-spacing: 1px; text-transform: uppercase; border-radius: 99px; background: #e4f6fb; color: #0a6f87; }
+.tag.sim { background: #ece8ff; color: #4d32c2; }
+
+pre { margin: 12px 0 0; padding: 14px 16px; font: 13.5px/1.6 var(--mono); background: var(--navy); color: #e9f0ff; border-radius: 10px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.out { margin: 12px 0 0; padding: 14px 16px; min-height: 72px; background: var(--tint); border-radius: 10px; overflow-wrap: anywhere; }
+.out p { margin: 0; color: var(--ink); }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; }
+th, td, caption { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--line); }
+caption { color: var(--soft); font-size: 14px; }
+details { margin: 14px 0; }
+summary { font-weight: 600; cursor: pointer; }
+.pager { display: flex; justify-content: space-between; margin: 8px 0; font-weight: 600; }
+.pager a { padding: 10px 0; color: var(--hi-text); }
+
+footer { margin-top: 24px; border-top: 1px solid var(--line); }
+footer .wrap { display: flex; align-items: center; gap: 14px; padding: 24px 0; }
+footer img { width: 30px; height: 30px; }
+footer span { font: 12px var(--mono); color: var(--soft); }
+.skip { position: fixed; top: -100px; left: 8px; z-index: 50; background: var(--white); padding: 8px 14px; border-radius: 8px; }
+.skip:focus { top: 8px; }
+
+/* view code pop-up */
+dialog { width: min(900px, 94%); background: var(--white); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+dialog::backdrop { background: rgba(8, 20, 48, 0.55); }
+dialog .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+dialog h2 { font-size: 22px; }
+dialog pre { max-height: 55vh; }
+
+/* demos */
+
+/* Full stack: browser -&gt; server -&gt; database */
+.flow { position: relative; display: flex; align-items: stretch; gap: 8px; margin-bottom: 24px; }
+.flow .node { flex: 1; padding: 12px; text-align: center; background: var(--tint); border-radius: 10px; transition: transform 0.25s, box-shadow 0.25s, background 0.25s; }
+.flow .node.on { background: #dbe7ff; box-shadow: 0 0 0 2px var(--blue), 0 10px 20px rgba(29, 95, 224, 0.28); transform: translateY(-4px); }
+.flow .node.on.good { background: #dcf3e5; box-shadow: 0 0 0 2px #2e9e5b, 0 10px 20px rgba(46, 158, 91, 0.28); }
+.flow .node.on.bad { background: #fbe0e3; box-shadow: 0 0 0 2px #c8202f, 0 10px 20px rgba(200, 32, 47, 0.28); }
+.packet { position: absolute; top: 50%; left: 0; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(201, 150, 43, 0.25), 0 0 14px 4px rgba(201, 150, 43, 0.6); opacity: 0; transition: left 0.4s ease-in-out, opacity 0.2s; pointer-events: none; z-index: 2; }
+.packet.go { opacity: 1; }
+#response.good { border-left: 4px solid #2e9e5b; }
+#response.bad { border-left: 4px solid #c8202f; }
+.flow .node b { display: block; font: 700 17px var(--serif); color: var(--navy); }
+.flow .node span { font-size: 13px; color: var(--soft); }
+.flow .link { align-self: center; font: 600 12px var(--mono); color: var(--blue); text-align: center; }
+
+/* HTML: "show tags" labels each element */
+.show-tags [data-tag]::before { content: attr(data-tag); display: block; font: 700 12px var(--mono); color: #8a2a66; margin: 8px 0 2px; }
+.show-tags [data-tag] { outline: 1px dashed #9db4e0; outline-offset: 3px; }
+
+/* HTML: a figure */
+figure { margin: 0 0 14px; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+figcaption { margin-top: 4px; font-size: 13px; color: var(--soft); }
+
+/* CSS: box model, flexbox (prayer flags) and grid */
+.stage { display: grid; place-items: center; min-height: 190px; padding: 16px; background: var(--tint); border-radius: 10px; }
+/* the box model in 3D: four nested layers that can float apart */
+.scene { perspective: 900px; min-height: 300px; overflow: hidden; cursor: grab; touch-action: pan-y; }
+.scene:active { cursor: grabbing; }
+.tilt { transform-style: preserve-3d; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.exploded .tilt { scale: 0.85; }
+.layer { transform-style: preserve-3d; transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.6s; }
+.l-margin { background: repeating-linear-gradient(45deg, #f6e7b8 0 6px, #fbf2d4 6px 12px); outline: 1px dashed var(--gold); }
+.l-border { background: var(--blue); }
+.l-padding { background: #cfe0ff; }
+.l-content { padding: 10px 18px; background: #fff; font-weight: 600; text-align: center; }
+.exploded .l-border, .exploded .l-padding, .exploded .l-content { transform: translateZ(44px); box-shadow: 0 14px 22px rgba(11, 42, 91, 0.28); }
+.exploded .l-margin { box-shadow: 0 10px 18px rgba(11, 42, 91, 0.18); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 12px 0 0; padding: 0; list-style: none; font: 12px var(--mono); }
+.legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; padding: 0; vertical-align: -1px; border: 1px solid var(--navy); border-radius: 3px; }
+.play { display: flex; min-height: 150px; padding: 10px; background: var(--tint); border-radius: 10px; }
+.flags span { width: 46px; height: 58px; border: 1px solid var(--navy); transform-origin: 50% 0; box-shadow: 0 8px 12px rgba(11, 42, 91, 0.18); animation: sway 3.2s ease-in-out infinite alternate; animation-delay: calc(var(--i) * -0.6s); }
+@keyframes sway { from { transform: rotate(-5deg); } to { transform: rotate(5deg) skewX(-3deg); } }
+.flags span:nth-child(1) { background: #1f6fd6; }
+.flags span:nth-child(2) { background: #fff; }
+.flags span:nth-child(3) { background: #c8202f; }
+.flags span:nth-child(4) { background: #2e9e5b; }
+.flags span:nth-child(5) { background: #f3c13a; }
+#gridBox { display: grid; gap: 8px; }
+#gridBox span { position: relative; display: flex; align-items: flex-end; min-height: 92px; overflow: hidden; padding: 8px 10px; color: #fff; font-size: 14px; font-weight: 600; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); border: 1px solid var(--navy); border-radius: 8px; transition: transform 0.25s, box-shadow 0.25s; }
+#gridBox img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; }
+#gridBox span::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(11, 42, 91, 0.92)); z-index: -1; }
+#gridBox span { isolation: isolate; }
+#gridBox span:hover { transform: translateY(-4px) scale(1.03); box-shadow: 0 10px 18px rgba(11, 42, 91, 0.3); }
+
+/* Bootstrap: only my own bits, the rest are Bootstrap classes */
+.card { overflow: hidden; transition: transform 0.25s, box-shadow 0.25s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 14px 26px rgba(11, 42, 91, 0.18); }
+.card-img-top { width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; border-bottom: 1px solid var(--line); transition: transform 0.5s; }
+.card:hover .card-img-top { transform: scale(1.05); }
+.plan-img { object-position: center 38%; }
+.modal-img { display: block; width: 100%; height: auto; }
+.card-body p { margin: 0 0 12px; font-size: 14px; }
+.card-title { font-family: var(--serif); color: var(--navy); }
+
+/* JavaScript: budget calculator, calculator and checklist */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field output { color: var(--blue); }
+.field input[type="range"] { margin-top: 8px; }
+.total { padding: 18px 20px; background: var(--navy); color: #fff; border-radius: 12px; }
+.total small { color: #9fb6e6; }
+.total strong { display: block; font: 700 36px/1.2 var(--serif); }
+.total span { font-size: 14px; color: #cfdcf7; }
+.meter { display: flex; height: 14px; margin: 16px 0 4px; overflow: hidden; border: 1px solid var(--navy); border-radius: 99px; }
+.meter span { transition: width 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+#budgetRows td { padding: 8px 4px; font-size: 14px; }
+#budgetRows td:nth-child(n+2) { text-align: right; white-space: nowrap; }
+#budgetRows td:last-child { color: var(--soft); width: 44px; }
+#budgetRows i { display: inline-block; width: 11px; height: 11px; margin-right: 9px; border: 1px solid var(--navy); border-radius: 3px; }
+.calc { width: 100%; max-width: 300px; margin: 0 auto; padding: 14px; background: var(--tint); border-radius: 16px; box-shadow: 0 18px 30px rgba(11, 42, 91, 0.14), inset 0 1px 0 #fff; }
+#calcSum { min-height: 20px; padding: 0 6px; text-align: right; font: 13px var(--mono); color: var(--soft); }
+#calcScreen { min-height: 54px; padding: 8px 14px; text-align: right; font: 28px var(--mono); background: #fff; border-radius: 10px; overflow-x: auto; white-space: nowrap; }
+.keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
+.keys button { --edge: #c9d3ea; padding: 13px 0; font-size: 18px; box-shadow: 0 4px 0 var(--edge); transition: transform 0.08s, box-shadow 0.08s; }
+.keys button:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge); }
+.keys .op { --edge: #a9c0f0; background: #dbe7ff; }
+.keys .fn { --edge: #e2d3a5; background: #f3ead2; }
+.keys .zero { grid-column: span 2; }
+.keys .eq { --edge: #04132e; grid-row: span 2; background: var(--navy); color: #fff; border-color: var(--navy); }
+.tape { margin: 0; padding: 0; list-style: none; font: 14px var(--mono); }
+.tape li { padding: 8px 0; border-bottom: 1px solid var(--line); text-align: right; }
+.tape li:first-child { color: var(--navy); font-weight: 700; }
+.empty, .tip { font-size: 14px; }
+.task { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.task span { flex: 1; }
+.task.done span { text-decoration: line-through; color: var(--soft); }
+.task button { padding: 3px 9px; font-size: 13px; }
+.celebrate { display: flex; align-items: center; gap: 14px; margin: 14px 0 0; padding: 12px 16px; background: var(--tint); border-radius: 10px; font: italic 19px var(--serif); color: var(--navy); }
+.celebrate[hidden] { display: none; }
+.celebrate .flags { display: flex; gap: 3px; }
+.celebrate .flags span { width: 13px; height: 17px; box-shadow: none; animation: pop 0.5s both; animation-delay: calc(var(--i) * 0.09s); }
+@keyframes pop { from { transform: translateY(10px) scale(0); opacity: 0; } to { transform: none; opacity: 1; } }
+.inline-form { display: flex; gap: 8px; }
+.inline-form input { flex: 1; min-width: 0; }
+
+/* chapter colours: the five prayer-flag colours, one for each chapter */
+body[data-ch="1"] { --hi: #1f6fd6; --hi-text: #1d5fe0; --n: "1"; }
+body[data-ch="2"] { --hi: #0b2a5b; --hi-text: #0b2a5b; --n: "2"; }
+body[data-ch="3"] { --hi: #c8202f; --hi-text: #b4182a; --n: "3"; }
+body[data-ch="4"] { --hi: #2e9e5b; --hi-text: #1f7a47; --n: "4"; }
+body[data-ch="5"] { --hi: #e0a912; --hi-text: #8a6209; --n: "5"; }
+
+/* "In short": four short explanations at the top of a chapter */
+.short { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px 40px; margin: 0 0 40px; }
+.short p { margin: 0; padding-top: 12px; border-top: 3px solid var(--hi); color: var(--ink); font-size: 15px; }
+
+/* home page: student details, mandala, references */
+.hero .who { margin: -6px 0 18px; font: 600 13px var(--mono); letter-spacing: 1.2px; text-transform: uppercase; color: var(--soft); }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; margin: 18px 0; }
+.facts div { padding: 8px 0; border-top: 1px solid var(--line); }
+.facts dt { font: 600 11px var(--mono); letter-spacing: 1.2px; text-transform: uppercase; color: var(--soft); }
+.facts dd { margin: 0; font-weight: 600; color: var(--navy); }
+.studio { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: center; }
+.studio h2 { margin: 10px 0 8px; font-size: clamp(26px, 3.2vw, 36px); }
+.studio h2 em { color: var(--blue); }
+.mandala-box canvas { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
+.refs { margin: 14px 0 0; padding: 0; list-style: none; }
+.refs li { padding: 10px 0; border-bottom: 1px solid var(--line); color: var(--soft); }
+.refs a { font-weight: 600; color: var(--navy); border-bottom: 1px solid var(--gold); }
+
+/* the editors in the HTML and CSS chapters */
+textarea { font: inherit; color: inherit; background: var(--white); border: 1px solid #cfd6e6; border-radius: 8px; padding: 10px 14px; }
+.editor { display: block; width: 100%; min-height: 230px; margin-top: 5px; font: 13.5px/1.6 var(--mono); font-weight: 400; resize: vertical; }
+.preview { display: block; width: 100%; height: 260px; margin-top: 5px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+
+/* page curtain: five prayer-flag colours slide over the page when you change page */
+.curtain { position: fixed; inset: 0; z-index: 100; display: flex; visibility: hidden; pointer-events: none; }
+.curtain span { flex: 1; transform: translateY(101%); }
+.curtain img { position: absolute; left: 50%; top: 50%; margin: -42px; opacity: 0; }
+.curtain.enter, .curtain.leave { visibility: visible; }
+.curtain.enter span { animation: curtain-in 0.5s cubic-bezier(0.8, 0, 0.2, 1) forwards; }
+.curtain.enter img { animation: curtain-show 0.3s 0.35s forwards; }
+.curtain.leave span { transform: none; animation: curtain-out 0.55s cubic-bezier(0.8, 0, 0.2, 1) forwards; }
+.curtain.leave img { opacity: 1; animation: curtain-hide 0.25s forwards; }
+.curtain.leave { animation: curtain-gone 0s 0.9s forwards; }
+.curtain span:nth-child(2) { animation-delay: 0.06s; }
+.curtain span:nth-child(3) { animation-delay: 0.12s; }
+.curtain span:nth-child(4) { animation-delay: 0.18s; }
+.curtain span:nth-child(5) { animation-delay: 0.24s; }
+@keyframes curtain-in { to { transform: none; } }
+@keyframes curtain-out { to { transform: translateY(-101%); } }
+@keyframes curtain-show { to { opacity: 1; } }
+@keyframes curtain-hide { to { opacity: 0; } }
+@keyframes curtain-gone { to { visibility: hidden; } }
+
+/* small screens */
+@media (max-width: 800px) {
+  .bar .wrap { height: auto; flex-wrap: wrap; padding: 10px 0; }
+  .bar nav { order: 3; width: 100%; flex-wrap: wrap; gap: 6px 18px; }
+  html { scroll-padding-top: 130px; }
+  .hero, .about, .cols, .flag-sec, .studio, .facts { grid-template-columns: 1fr; gap: 28px; }
+  .facts { gap: 0; }
+  .hero { padding: 40px 0; }
+  .flow { flex-direction: column; }
+  .packet { display: none; }
+  .toc a { grid-template-columns: 48px 1fr auto; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 12px; letter-spacing: 1.5px; }
+}
+/* fade-up when a section scrolls into view (the class is added by common.js) */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s, transform 0.6s; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .toc svg, .tilt, .layer, .card, .card-img-top, .flow .node, .packet, #gridBox span, .meter span { transition: none; }
+  .flags span, .celebrate .flags span { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .curtain { display: none; }
+}
+@media print { .reveal { opacity: 1; transform: none; } }
+</template>
+<template data-file="common.js">// Shared by every page.
+
+// A shorter way to write document.getElementById
+function $(id) {
+  return document.getElementById(id);
+}
+
+// fade-up as sections scroll into view
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches &amp;&amp; "IntersectionObserver" in window) {
+  const watcher = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        watcher.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll(".panel, .toc li, .section, .pager").forEach(function (box) {
+    box.classList.add("reveal");
+    watcher.observe(box);
+  });
+}
+
+// page curtain
+// Clicking a link to another page slides five coloured strips over the screen.
+// the next page lifts them again
+const curtain = $("curtain");
+const lessMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+try {
+  if (sessionStorage.getItem("curtain") &amp;&amp; !lessMotion) curtain.classList.add("leave");
+  sessionStorage.removeItem("curtain");
+} catch (error) { /* storage blocked: no curtain on arrival */ }
+
+document.addEventListener("click", function (event) {
+  const link = event.target.closest("a[href]");
+  if (!link || lessMotion || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (!/^[\w-]+\.html(#.*)?$/.test(link.getAttribute("href"))) return;
+
+  event.preventDefault();
+  curtain.classList.remove("leave");
+  curtain.classList.add("enter");
+  try { sessionStorage.setItem("curtain", "1"); } catch (error) { /* ignore */ }
+  setTimeout(function () { location.href = link.href; }, 650);
+});
+
+// coming back with the Back button can restore the page with the curtain still down
+window.addEventListener("pageshow", function (event) {
+  if (event.persisted) curtain.className = "curtain";
+});
+
+// view code pop-up
+// the page keeps copies of its files in &lt;template&gt; tags, this puts them in the dialog
+const files = document.querySelectorAll("template[data-file]");
+const picker = $("codeFile");
+const listing = $("codeListing");
+
+files.forEach(function (file) {
+  picker.add(new Option(file.dataset.file));
+});
+
+function showFile() {
+  listing.textContent = files[picker.selectedIndex].content.textContent;
+  listing.scrollTop = 0;
+  $("codeCopy").textContent = "Copy code";
+}
+
+picker.onchange = showFile;
+$("viewCode").onclick = function () { showFile(); $("codeDialog").showModal(); };
+$("codeClose").onclick = function () { $("codeDialog").close(); };
+
+$("codeCopy").onclick = async function () {
+  try {
+    await navigator.clipboard.writeText(listing.textContent);
+    $("codeCopy").textContent = "Copied!";
+  } catch (error) {
+    getSelection().selectAllChildren(listing);
+    $("codeCopy").textContent = "Press Ctrl+C";
+  }
+};
+</template>
+<template data-file="bootstrap.js">// Chapter 4: Bootstrap
+// Bootstrap runs the modal and the accordion. This file only fills the modal and shows the breakpoint.
+
+// When a Details button opens the modal, copy that card's name, text and picture into it
+$("siteModal").addEventListener("show.bs.modal", function (event) {
+  const button = event.relatedTarget;
+  $("siteModalTitle").textContent = button.dataset.title;
+  $("siteModalText").textContent = button.dataset.text;
+  $("siteModalImg").src = "assets/images/sites/" + button.dataset.img + ".svg";
+  $("siteModalImg").alt = "Illustration of " + button.dataset.title;
+});
+
+// Which breakpoint is the window in?
+function showBreakpoint() {
+  const width = window.innerWidth;
+  let name = "xs (under 576px)";
+  if (width &gt;= 1400) name = "xxl (1400px and up)";
+  else if (width &gt;= 1200) name = "xl (1200px and up)";
+  else if (width &gt;= 992) name = "lg (992px and up)";
+  else if (width &gt;= 768) name = "md (768px and up)";
+  else if (width &gt;= 576) name = "sm (576px and up)";
+
+  $("widthNow").textContent = width;
+  $("breakpoint").textContent = name;
+}
+window.addEventListener("resize", showBreakpoint);
+showBreakpoint();
+</template>
+
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/common.js"></script>
+<script src="js/bootstrap.js"></script>
+</body>
+</html>

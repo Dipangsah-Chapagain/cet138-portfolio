@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 486" role="img" aria-label="Illustration: the Himalaya behind Boudhanath stupa, with prayer flags, inside an arch">
+<defs><clipPath id="a"><path d="M16 470V210A184 184 0 0 1 384 210V470Z"/></clipPath>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcebff"/><stop offset="1" stop-color="#fdfcf8"/></linearGradient></defs>
+<path d="M16 470V210A184 184 0 0 1 384 210V470Z" fill="url(#sky)"/>
+<g clip-path="url(#a)">
+  <circle cx="262" cy="150" r="36" fill="none" stroke="#12b5d9" stroke-width="1.5"/><circle cx="262" cy="150" r="24" fill="#fff" opacity=".7"/>
+  <path fill="#12b5d9" d="M120 101Q121.4 108.6 129 110Q121.4 111.4 120 119Q118.6 111.4 111 110Q118.6 108.6 120 101Z"/><path fill="#1d5fe0" d="M318 82Q319.0 87.0 324 88Q319.0 89.0 318 94Q317.0 89.0 312 88Q317.0 87.0 318 82Z"/>
+  <path d="M0 330L70 215L105 262L165 150L235 280L290 205L345 290L400 240V486H0Z" fill="#c6d9f7"/>
+  <path d="M165 150L143 190L158 184L170 200L181 183L196 192Z M70 215L52 246L68 240L80 250L91 236Z M290 205L272 236L288 230L298 242L310 228Z" fill="#fff"/>
+  <path d="M0 372L80 300L140 345L215 285L300 350L360 312L400 340V486H0Z" fill="#8fb0ea"/>
+  <path d="M0 418Q110 372 200 398T400 392V486H0Z" fill="#0b2a5b"/>
+  <path d="M0 438Q120 404 210 428T400 420" fill="none" stroke="#12b5d9" stroke-width="1" opacity=".7"/>
+</g>
+<!-- Boudhanath stupa -->
+<g stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="128" y="389" width="144" height="14" fill="#fffdf6"/>
+  <rect x="141" y="378" width="118" height="11" fill="#fffdf6"/>
+  <rect x="154" y="367" width="92" height="11" fill="#fffdf6"/>
+  <path d="M156 367A44 44 0 0 1 244 367Z" fill="#fffdf6"/>
+  <rect x="181" y="290" width="38" height="32" fill="#fffdf6"/>
+  <g stroke-width="1.2"><rect x="186.0" y="284" width="28.0" height="6" fill="#c9962b"/><rect x="186.9" y="278" width="26.2" height="6" fill="#c9962b"/><rect x="187.8" y="272" width="24.4" height="6" fill="#c9962b"/><rect x="188.7" y="266" width="22.6" height="6" fill="#c9962b"/><rect x="189.6" y="260" width="20.8" height="6" fill="#c9962b"/><rect x="190.5" y="254" width="19.0" height="6" fill="#c9962b"/><rect x="191.4" y="248" width="17.2" height="6" fill="#c9962b"/><rect x="192.3" y="242" width="15.4" height="6" fill="#c9962b"/><rect x="193.2" y="236" width="13.6" height="6" fill="#c9962b"/></g>
+  <path d="M188 236a12 9 0 0 1 24 0z" fill="#c9962b"/>
+  <path d="M200 227V214" stroke="#c9962b" stroke-width="2.2"/><circle cx="200" cy="211" r="3" fill="#c9962b" stroke="none"/>
+  <path d="M188 304q4-4 8 0M204 304q4-4 8 0" fill="none" stroke-width="2"/><path d="M200 308v7" stroke-width="1.6"/>
+</g>
+<!-- prayer flags -->
+<g><path d="M200 214Q112 226 26 312" fill="none" stroke="#0b2a5b" stroke-width="1"/><path d="M200 214Q288 226 374 312" fill="none" stroke="#0b2a5b" stroke-width="1"/>
+<rect x="-6" y="0" width="12" height="15" fill="#1f6fd6" stroke="#0b2a5b" stroke-width=".8" transform="translate(189.0 215.8) rotate(169.3)"/><rect x="-6" y="0" width="12" height="15" fill="#ffffff" stroke="#0b2a5b" stroke-width=".8" transform="translate(167.1 221.1) rotate(163.5)"/><rect x="-6" y="0" width="12" height="15" fill="#c8202f" stroke="#0b2a5b" stroke-width=".8" transform="translate(145.2 228.7) rotate(158.1)"/><rect x="-6" y="0" width="12" height="15" fill="#2e9e5b" stroke="#0b2a5b" stroke-width=".8" transform="translate(123.4 238.7) rotate(153.0)"/><rect x="-6" y="0" width="12" height="15" fill="#f3c13a" stroke="#0b2a5b" stroke-width=".8" transform="translate(101.6 250.9) rotate(148.3)"/><rect x="-6" y="0" width="12" height="15" fill="#1f6fd6" stroke="#0b2a5b" stroke-width=".8" transform="translate(79.9 265.5) rotate(144.0)"/><rect x="-6" y="0" width="12" height="15" fill="#ffffff" stroke="#0b2a5b" stroke-width=".8" transform="translate(58.3 282.4) rotate(140.1)"/><rect x="-6" y="0" width="12" height="15" fill="#c8202f" stroke="#0b2a5b" stroke-width=".8" transform="translate(36.8 301.5) rotate(136.6)"/><rect x="-6" y="0" width="12" height="15" fill="#1f6fd6" stroke="#0b2a5b" stroke-width=".8" transform="translate(211.0 215.8) rotate(10.7)"/><rect x="-6" y="0" width="12" height="15" fill="#ffffff" stroke="#0b2a5b" stroke-width=".8" transform="translate(232.9 221.1) rotate(16.5)"/><rect x="-6" y="0" width="12" height="15" fill="#c8202f" stroke="#0b2a5b" stroke-width=".8" transform="translate(254.8 228.7) rotate(21.9)"/><rect x="-6" y="0" width="12" height="15" fill="#2e9e5b" stroke="#0b2a5b" stroke-width=".8" transform="translate(276.6 238.7) rotate(27.0)"/><rect x="-6" y="0" width="12" height="15" fill="#f3c13a" stroke="#0b2a5b" stroke-width=".8" transform="translate(298.4 250.9) rotate(31.7)"/><rect x="-6" y="0" width="12" height="15" fill="#1f6fd6" stroke="#0b2a5b" stroke-width=".8" transform="translate(320.1 265.5) rotate(36.0)"/><rect x="-6" y="0" width="12" height="15" fill="#ffffff" stroke="#0b2a5b" stroke-width=".8" transform="translate(341.7 282.4) rotate(39.9)"/><rect x="-6" y="0" width="12" height="15" fill="#c8202f" stroke="#0b2a5b" stroke-width=".8" transform="translate(363.2 301.5) rotate(43.4)"/></g>
+<path d="M16 470V210A184 184 0 0 1 384 210V470Z" fill="none" stroke="#0b2a5b" stroke-width="2"/>
+<path d="M30 470V212A170 170 0 0 1 370 212V470" fill="none" stroke="#0b2a5b" stroke-width=".8" opacity=".35"/>
+<rect x="8" y="468" width="384" height="3" fill="#0b2a5b"/>
+</svg>
